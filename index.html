@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Timestamp Studio — Date &amp; Timelapse Video Generator</title>
+<meta name="description" content="Free in-browser timestamp and date-timelapse video generator with clock sounds. Export MP4 for Reels, Shorts and TikTok.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cinzel:wght@400;700;900&family=Courier+Prime:wght@400;700&family=Inter:wght@400;700;900&family=JetBrains+Mono:wght@400;700;800&family=Montserrat:wght@400;700;900&family=Orbitron:wght@400;700;900&family=Playfair+Display:wght@400;700;900&family=Roboto+Mono:wght@400;700&family=Share+Tech+Mono&family=Space+Mono:wght@400;700&family=Special+Elite&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header><b>⏱ Timestamp Studio</b><select id="preset"></select><button id="save">Save preset</button><label class="btn">Load preset<input id="load" type="file" accept=".json" hidden></label></header>
+<div class="app">
+<aside><nav id="tabs"></nav><div id="panels"></div></aside>
+<main>
+<div class="stage"><canvas id="pv"></canvas></div>
+<div class="bar"><button id="pp">▶ Play</button><input id="scrub" type="range" min="0" max="1000" value="0"><span id="tl">0.0s</span></div>
+<div class="bar"><button id="go" class="primary">Render &amp; Download MP4</button><progress id="prog" value="0" max="1"></progress><span id="st"></span></div>
+</main></div>
+<script src="app.js"></script>
+</body></html>
